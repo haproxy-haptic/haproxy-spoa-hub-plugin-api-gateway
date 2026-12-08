@@ -7,6 +7,17 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.1.2] - 2026-12-08
+
+### Changed
+
+- Release builds use Rust 1.100.
+- Update jsonschema to 0.64.
+
+### Security
+
+- Update serde_json to 1.0.157 for RUSTSEC-2026-0649.
+
 ## [0.1.1] - 2026-11-27
 
 ### Changed
